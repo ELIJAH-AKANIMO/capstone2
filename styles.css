@@ -1,0 +1,149 @@
+body {
+    color: #45504E;
+    margin: -10px;
+    text-align: center;
+    font-family: "serif", sans-serif;
+}
+
+div {
+    display: block;
+}
+
+.first-container {
+    background-color: #696FC7;
+    padding-top: 100px;
+    position: relative;
+    margin: 0px 0px 0px 0px
+}
+
+.first-word {
+    color: #eaf6f6;
+}
+
+h1 {
+    color: #45504E;
+    margin: 50px auto 0 auto;
+    font-family: "serif", serif;
+    font-size: 5rem;
+    display: block;
+    margin-block-start: 0.5em;
+    margin-block-end: 0.5em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+}
+
+h2 {
+    display: block;
+    font-family: "serif", serif;
+    color: #45504E;
+    font-weight: bold;
+    font-size: 2.5rem;
+    padding-bottom: 10px;
+    margin-block-start: 0.75em;
+    margin-block-end: 0.75em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+}
+
+.forex {
+    text-decoration: underline;
+    color: greenyellow;
+}
+
+.top-image {
+    align-content: center;
+    display: inline;
+    justify-content: space-between;
+    column-gap: 2rem;
+    margin: 100px auto 0 auto;
+    width: 50%;
+}
+
+.chart {
+    margin-bottom: 600px;
+    width: 200px;
+}
+
+.programming {
+    width: 100px;
+    margin-bottom: 600px;
+}
+
+.second-container {
+    margin: 100px 0px;
+}
+
+.profile > img {
+    height: 150px;
+    width: 150px;
+    border-radius: 5rem;
+}
+
+.intro {
+    width: 30%;
+    margin: auto auto auto auto;
+}
+
+hr {
+    border: dotted #E6E6E6 2px;
+    border-bottom: none;
+    width: 3%;
+    margin: 100px auto 100px auto;
+    overflow: hidden;
+    display: block;
+    margin-block-start: 5em;
+    margin-block-end: 5em;
+    margin-inline-start: auto;
+    margin-inline-end: auto;
+}
+
+p {
+    display: block;
+    line-height: 2;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+}
+
+h3 {
+    display: block;
+    font-size: 1.17em;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #6767A3;
+    background-image: linear-gradient(to bottom, #6767A3, #6F54BA);
+    text-decoration: none;
+}
+
+a:hover {
+    color: gainsboro;
+}
+
+a {
+    color: #45504E;
+    font-family: "sans-serif", sans-serif;
+}
+
+.btn {
+    background-color: #E6E6E6;
+    border-radius: 8px;
+    font-family: "serif", serif;
+    font-size: 20px;
+    padding: 10px 20px 10px 20px;
+}
+
+.third-container {
+    background-color: #6767A3;
+    padding: 50px 0px 20px 0px;
+}
+
+.copyright {
+    font-size: 0.8em;
+    font-weight: bold;
+    padding: 20px 0px 20px 0px;
+    color: #eaf6f6;
+    font-family: "serif", serif;
+}
